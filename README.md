@@ -2,7 +2,7 @@
 
 自作の「ϟ数（いなずま数）」で現れる左右の動きを手掛かりに、Zaremba 予想のうち分母が7のべき乗の場合を調べた。ϟ数の原案と問題設定は S.U.、探索・証明案・検算コードと文章の作成には ChatGPT（Codex）を用いた。第三者の査読と形式的な証明検証は未実施。
 
-**[解説と証明のPDF](inazuma-7.pdf)**　·　[検算用Python](verify100.py)　·　[分子と部分商の一覧](records.json)　·　[探索の経緯](history.md)
+**[Zennの解説記事](https://zenn.dev/0629/articles/ea4144fc66542c)**　·　**[解説と証明のPDF](inazuma-7.pdf)**　·　[検算用Python](verify100.py)　·　[分子と部分商の一覧](records.json)　·　[探索の経緯](history.md)
 
 まずこのリポジトリを ZIP でダウンロードして展開し、フォルダ内で次を実行する。追加パッケージは不要。
 
